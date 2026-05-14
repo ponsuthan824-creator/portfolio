@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pon Suthan L — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">PS<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">DEVELOPER</div>
+    <div class="hero-content">
+      <div class="hero-tag">Computer Science Engineer</div>
+      <h1 class="hero-name">
+        <span class="name-line">Pon</span>
+        <span class="name-line italic">Suthan</span>
+        <span class="name-line">L.</span>
+      </h1>
+      <p class="hero-sub">Data Science · Web Development · Machine Learning</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">/ About Me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Crafting Digital <em>Experiences</em></h2>
+          <p>I'm a motivated Computer Science Engineering fresher from SRM Valliammai Engineering College, Kattankulathur, with a solid CGPA of 8.27. Passionate about Data Science and Web Development, I turn ideas into impactful digital solutions.</p>
+          <p>With hands-on internship experience in Data Science and a knack for problem-solving, I bring both analytical thinking and creative execution to every project.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">8.27</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-card">
+            <div class="card-header">
+              <div class="avatar-ring">
+                <div class="avatar-initials">PS</div>
+              </div>
+              <div>
+                <div class="card-name">Pon Suthan L</div>
+                <div class="card-role">CS Engineer · Data Science</div>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="info-row"><span class="info-icon">📍</span> Tenkasi, Tamil Nadu</div>
+              <div class="info-row"><span class="info-icon">🎓</span> B.E Computer Science, 2027</div>
+              <div class="info-row"><span class="info-icon">🧠</span> ML · Python · Web Dev</div>
+              <div class="info-row"><span class="info-icon">🌐</span> Tamil & English</div>
+            </div>
+            <div class="card-tag">Open to Opportunities</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">/ Skills</div>
+      <h2 class="section-title">Tech <em>Stack</em></h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="Python">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="Java">
+          <div class="skill-icon">☕</div>
+          <div class="skill-name">Java</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="HTML">
+          <div class="skill-icon">🌐</div>
+          <div class="skill-name">HTML</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="CSS">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">CSS</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="Machine Learning">
+          <div class="skill-icon">🤖</div>
+          <div class="skill-name">Machine Learning</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+        </div>
+        <div class="skill-card" data-skill="Data Science">
+          <div class="skill-icon">📊</div>
+          <div class="skill-name">Data Science</div>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-label">/ Experience</div>
+      <h2 class="section-title">My <em>Journey</em></h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Nov 2025</div>
+          <div class="timeline-card">
+            <div class="tcard-tag">Internship</div>
+            <h3>Data Science Intern</h3>
+            <div class="tcard-company">Appin Technology, Coimbatore</div>
+            <ul>
+              <li>Assisted in data collection, cleaning, and preprocessing pipelines</li>
+              <li>Performed data analysis and visualization using Python libraries</li>
+              <li>Applied machine learning models under expert guidance</li>
+              <li>Supported project documentation and technical reporting</li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023 – Present</div>
+          <div class="timeline-card">
+            <div class="tcard-tag">Education</div>
+            <h3>B.E Computer Science Engineering</h3>
+            <div class="tcard-company">SRM Valliammai Engineering College, Kattankulathur</div>
+            <ul>
+              <li>CGPA: 8.27 — Expected Graduation 2027</li>
+              <li>Participated in national-level symposiums</li>
+              <li>Industry visits: ISRO, NLC, Spectrum (Kerala)</li>
+              <li>Active in workshops and seminars</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">/ Projects</div>
+      <h2 class="section-title">What I've <em>Built</em></h2>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-tag">Machine Learning · Healthcare</div>
+          <h3>Neuro Scan Brain Tumor Detection</h3>
+          <p>A deep learning system to identify and classify brain tumors from MRI scans using image processing and ML techniques. Focused on preprocessing accuracy and model evaluation.</p>
+          <div class="project-stack">
+            <span>Python</span>
+            <span>OpenCV</span>
+            <span>TensorFlow</span>
+            <span>MRI Imaging</span>
+          </div>
+          <div class="project-status">
+            <span class="status-dot"></span> Completed Feb 2026
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-tag">Data Science</div>
+          <h3>Data Analysis & Visualization</h3>
+          <p>Comprehensive data exploration and visualization pipelines developed during internship — cleaning messy datasets and generating actionable insights.</p>
+          <div class="project-stack">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="achievements section" id="achievements">
+    <div class="container">
+      <div class="section-label">/ Achievements</div>
+      <h2 class="section-title">Awards & <em>Recognition</em></h2>
+      <div class="achievements-grid">
+        <div class="ach-card gold">
+          <div class="ach-medal">🥇</div>
+          <div class="ach-place">1st Place</div>
+          <div class="ach-event">BLUE BATTLE</div>
+          <div class="ach-category">Web Development</div>
+          <p>Clinched first place in the competitive web development event, showcasing innovative design and robust coding skills against top competitors.</p>
+        </div>
+        <div class="ach-card bronze">
+          <div class="ach-medal">🥉</div>
+          <div class="ach-place">3rd Place</div>
+          <div class="ach-event">AIRO 5.0</div>
+          <div class="ach-category">Web Creativity</div>
+          <p>Secured third position in the Web Creativity event at AIRO 5.0, demonstrating exceptional creative design and front-end development proficiency.</p>
+        </div>
+        <div class="ach-card cert">
+          <div class="ach-medal">📜</div>
+          <div class="ach-place">Certified</div>
+          <div class="ach-event">Python Programming</div>
+          <div class="ach-category">Certification</div>
+          <p>Earned Python Programming Certification, validating proficiency in scripting, OOP, and application development.</p>
+        </div>
+        <div class="ach-card cert">
+          <div class="ach-medal">📊</div>
+          <div class="ach-place">Certified</div>
+          <div class="ach-event">Data Science</div>
+          <div class="ach-category">Certification</div>
+          <p>Data Science certification covering statistical analysis, machine learning fundamentals, and data pipeline construction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">/ Contact</div>
+      <h2 class="section-title">Let's <em>Connect</em></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>I'm actively looking for internships and full-time opportunities. Whether you have a question, a project, or just want to say hi — my inbox is open!</p>
+          <div class="contact-links">
+            <a href="mailto:ponsuthan824@gmail.com" class="contact-item">
+              <span class="ci-icon">✉️</span>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value">ponsuthan824@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:9361990947" class="contact-item">
+              <span class="ci-icon">📞</span>
+              <div>
+                <div class="ci-label">Phone</div>
+                <div class="ci-value">+91 93619 90947</div>
+              </div>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <div>
+                <div class="ci-label">Location</div>
+                <div class="ci-value">Tenkasi, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send Message →</button>
+          <div class="form-success" id="formSuccess">Message sent! I'll get back to you soon 🎉</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">PS<span class="dot">.</span></div>
+      <p>Designed & Built by Pon Suthan L · 2026</p>
+      <p class="footer-quote">"Code is poetry written in logic."</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
